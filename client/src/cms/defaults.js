@@ -110,7 +110,7 @@ export const pages = [
   ]),
   page('contact', 'Contact Us', 'رابطہ کریں', 'We are here Monday to Saturday, 10am – 8pm PKT. Call, email or message us on WhatsApp.', IMG.street, [
     { type: 'heading', text: 'Visit the studio', textUr: 'اسٹوڈیو' },
-    { type: 'paragraph', text: 'Gulgasht Colony, Multan, Pakistan · 0300 1234567 · hello@fashionist.store', textUr: '' },
+    { type: 'paragraph', text: 'Gulgasht Colony, Multan,Punjab; Pakistan · 03098648578 · hello@fashionist.store', textUr: '' },
   ]),
   page('shipping', 'Shipping', 'شپنگ', 'We deliver nationwide via trusted courier partners.', null, [
     { type: 'heading', text: 'Delivery times', textUr: 'ڈیلیوری کا وقت' },

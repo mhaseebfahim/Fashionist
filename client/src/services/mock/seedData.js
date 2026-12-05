@@ -210,7 +210,7 @@ export const coupons = [
 ];
 
 export const settings = {
-  store: { name: 'Fashionist', logo: '', phone: '0300 1234567', email: 'hello@fashionist.store', whatsapp: '', address: 'Gulgasht Colony, Multan, Pakistan' },
+  store: { name: 'Fashionist', logo: '', phone: '03098648578', email: 'hello@fashionist.store', whatsapp: '', address: 'Gulgasht Colony, Multan, Pakistan' },
   shippingRates: { Multan: 150, Lahore: 200, Karachi: 250, Islamabad: 220, Rawalpindi: 220 },
   defaultShippingFee: 250,
   freeShippingAbove: 5000,

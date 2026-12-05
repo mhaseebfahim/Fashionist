@@ -50,7 +50,7 @@ function RiderPicker({ order, busy, onSend }) {
           <Field label="Vehicle"><select className="input" value={manual.vehicle} onChange={(e) => setManual({ ...manual, vehicle: e.target.value })}>{RIDER_VEHICLES.map((v) => <option key={v}>{v}</option>)}</select></Field>
         </div>
       )}
-      {valid && <a href={waLink(chosen.phone, brief)} target="_blank" rel="noreferrer" className="btn-outline w-full px-3 py-2.5"><MessageCircle className="h-4 w-4" /> Send address to rider on WhatsApp</a>}
+      {valid && <a href={waLink(chosen.phone, brief)} target="_blank" rel="noreferrer" className="btn-outline w-full px-3 py-2.5"><MessageCircle className="h-4 w-4" /> Send address to rider on </a>}
       <Button className="w-full" loading={busy} disabled={!valid} onClick={() => onSend({ rider: { name: chosen.name.trim(), phone: chosen.phone, vehicle: chosen.vehicle || 'Bike' } })}>Mark out for delivery</Button>
     </div>
   );
